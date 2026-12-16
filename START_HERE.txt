@@ -1,0 +1,27 @@
+GETRANKD! - Final dashboard update
+
+Copy these files into your existing GetRankd project folder (the inner
+GetRankd_Final folder). Replace existing source files if asked. Keep your
+rrrocket.exe and your replay files. No new Python packages are needed.
+
+In VS Code PowerShell:
+  g++ -std=c++17 GetRankd.cpp -o GetRankd.exe
+  python launch_ui.py
+
+The browser opens a local dashboard. Choose one CSV or multiple replay
+files and click Analyze files. Game numbering follows selection order;
+check the game order before interpreting trends. Load sample resets to
+fictional data. Ctrl+C stops the server. The terminal interface still works:
+  .\GetRankd.exe replay_stats.csv
+
+C++: vectors store matches; unordered_map aggregates players; priority_queue
+ranks performance and series averages; calculateRating uses the original
+experimental 1-10 formula. exportAnalysis exposes results as JSON.
+Python: local HTTP bridge and replay conversion using rrrocket.
+HTML/CSS/JS: display, selection, charts and team-color summaries.
+
+Team wins are inferred from player goal totals, not authoritative replay
+score metadata. Team colors may switch across games. Comparison colors
+identify the two selected players, not necessarily their teams. Missing
+demolitions are set to zero by the importer and reported as a warning.
+Preset rendering and thumbnail API are deferred. No external car imagery.

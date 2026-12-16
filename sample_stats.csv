@@ -1,0 +1,13 @@
+match,player,team,score,goals,assists,saves,shots,demos
+1,Aero,Blue,584,2,1,1,4,2
+1,Nova,Blue,372,1,1,2,3,1
+1,Volt,Orange,466,2,0,2,4,0
+1,Jinx,Orange,289,0,1,3,2,1
+2,Aero,Orange,325,0,2,2,2,0
+2,Nova,Orange,513,2,1,1,5,0
+2,Volt,Blue,402,1,0,3,3,2
+2,Jinx,Blue,360,1,1,1,2,1
+3,Aero,Blue,496,1,2,2,4,1
+3,Nova,Blue,301,0,1,3,2,2
+3,Volt,Orange,612,3,0,2,5,1
+3,Jinx,Orange,274,0,0,4,1,0
