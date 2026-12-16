@@ -1,0 +1,9 @@
+*.exe
+*.o
+*.replay
+__pycache__/
+game*_full.json
+game*_pretty.json
+player_presets.json
+preset_data.txt
+replay_stats.csv
